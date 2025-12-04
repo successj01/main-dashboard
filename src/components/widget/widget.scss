@@ -1,0 +1,63 @@
+.widget {
+    display: flex;
+    justify-content: space-between;
+    flex: 1;
+    padding: 10px;
+    -webkit-box-shadow: 2px 4px 6px  1px rgba(0,0,0.47);
+    box-shadow: 2px 4px 6px  1px rgba(201, 201, 201,0.47);
+    border-radius: 10px;
+    height: 100px;
+
+    .left, 
+    .right {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        .title {
+            font-weight: bold;
+            font-size: 14px;
+            color: rgba(110, 188, 106, 0.301);
+        }
+
+        .counter {
+            font-size: 28px;
+            font-weight: 300;
+        }
+
+        .link {
+            width: max-content;
+            font-size: 12px;
+            border-bottom: 1px solid gray;
+        }
+
+        .percentage {
+            display: flex;
+            align-items: center;
+            gap: 3px;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 4px 8px;
+            border-radius: 6px;
+
+            &.positive {
+                color: green;
+                border: 1px solid #42b742;
+            }
+            &.negative {
+                color: red;
+                border: 1px solid rgba(220, 20, 60, 0.277);
+            }
+        }
+
+        icon {
+            font-size: 18px;
+            padding: 5px;
+            background-color: rgb(128,0,128, 0.541);
+            border-radius: 5px;
+            align-self: flex-end;
+        }
+
+    }
+}
+

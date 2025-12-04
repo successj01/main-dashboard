@@ -1,0 +1,118 @@
+.datatable {
+    height: 600px;
+    padding: 24px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    font-family: "Inter", sans-serif;
+
+    .datatableTitle {
+        width: 100%;
+        font-size: 24px;
+        color: gray;
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .link {
+            text-decoration: none;
+            color: green;
+            font-size: 16px;
+            font-weight: 400;
+            border: 1px solid green;
+            padding: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    }
+
+    // Row hover
+    .MuiDataGrid-row:hover {
+        background-color: #f3f4f6 !important;
+        transform: scale(1.002);
+        transition: all 0.15s ease-in-out;
+    }
+
+    // User image + name
+    .cellWithImg {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        .cellImg {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #e5e7eb;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+            &:hover {
+                transform: scale(1.1);
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+            }
+        }
+
+        .cellName {
+            font-weight: 500;
+            color: #1f2937;
+        }
+    }
+
+    // Status badges
+    .cellWithStatus {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 13px;
+        text-transform: capitalize;
+        transition: all 0.2s ease-in-out;
+
+        &.active {
+            color: #22c55e;
+        }
+
+        &.pending {
+            color: #eab308;
+        }
+
+        &.passive {
+            color: #ec4899;
+        }
+    }
+.cellAction {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 100%;
+
+    .actionBtn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* View button – Dark Blue */
+.actionBtn.view {
+  color: rgb(38, 38, 87);
+  border-color: blue;
+}
+
+/* Delete button – Crimson */
+.actionBtn.delete {
+  color:  crimson;
+  border-color: crimson;
+}
+
+}
+
+}
+
+
+
